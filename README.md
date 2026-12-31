@@ -30,8 +30,6 @@ No game files are included. You need your own copy of *Stacking*.
 
 **Uninstall:** double-click `Uninstall.bat`.
 
-If you see “access denied”, run the file as administrator.
-
 ## 🐧 Linux / Steam Deck / Bazzite
 
 This patches the **Windows** version running through Proton or Wine, not the native Linux build. On Steam, force a Proton version under **Properties > Compatibility** first.
