@@ -1,4 +1,4 @@
-# 🪆 "Stacking" FPS Unlock 🪆
+# 🪆 "StackingFrames" FPS Unlock 🪆
 
 ### Unofficial FPS unlock mod for the GOG and Steam versions of *Stacking*
 
