@@ -14,6 +14,13 @@ LINUX / STEAM DECK / BAZZITE (Windows version via Proton or Wine)
   2. Run:        python3 stacking_fps.py
      Uninstall:  python3 stacking_fps.py restore
 
+ULTRAWIDE FIX (experimental, optional)
+  Windows:  Run UW-Install.bat      Remove: UW-Uninstall.bat
+            (Needs ultrawide.ps1 next to Stack.exe too)
+  Linux:    python3 ultrawide.py    Remove: python3 ultrawide.py restore
+  
+Install the FPS unlock first. Uninstall ultrawide before changing FPS.
+
 NOTES
   Game speed, physics, animation or audio issues are possible.
 

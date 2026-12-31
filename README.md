@@ -41,9 +41,19 @@ python3 stacking_fps.py           # install (asks for FPS)
 python3 stacking_fps.py restore   # uninstall
 ```
 
+## 🖥️ Ultrawide fix (experimental)
+
+Draws menus and HUD in a centered 16:9 frame and lines up the mouse. It’s optional and separate from the FPS unlock. Speech bubbles, markers and some menus may still look off. See the [patch notes](CHANGELOG.md).
+
+**Windows:** Copy `UW-Install.bat`, `UW-Uninstall.bat` and `ultrawide.ps1` next to `Stack.exe`, then run `UW-Install.bat`. To remove it, run `UW-Uninstall.bat`.
+
+**Linux:** Copy `ultrawide.py` next to `Stack.exe`, then run `python3 ultrawide.py`. To remove it, run `python3 ultrawide.py restore`.
+
+> Install the FPS unlock first. Before changing or removing the FPS unlock, uninstall the ultrawide fix.
+
 ## 🙌 Credits
 
-- **Special thanks to [larsoyd](https://github.com/larsoyd)** for the [Costume Quest Modernization Patch](https://github.com/larsoyd/costume-quest-modernization-patch). Its write-up on how *Costume Quest* handles frame rate pointed the way for this mod. Go check it out!
+- **HUGE thanks to [larsoyd](https://github.com/larsoyd)** for the [Costume Quest Modernization Patch](https://github.com/larsoyd/costume-quest-modernization-patch). Its write-up on how *Costume Quest* handles frame rate pointed the way for this mod. Go check it out!
 - *Stacking* was developed by Double Fine Productions
 - FPS modification created by Chase Armstrong
 
